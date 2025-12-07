@@ -1,0 +1,4 @@
+T0tal: Rs l200 | Pald: 1OOO | Due: 2OO
+Discount: lO%
+Patient: John Smith
+Date: 07/12/2023
